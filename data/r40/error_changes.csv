@@ -1,0 +1,13 @@
+split,view,seed,real_fixed,real_harmed,fake_fixed,fake_harmed
+drct,native,42,31,1,26,0
+drct,native,43,13,7,50,0
+drct,native,44,7,8,54,0
+drct,standardized,42,22,6,5,38
+drct,standardized,43,15,5,18,19
+drct,standardized,44,3,23,27,7
+synth,native,42,165,0,1,217
+synth,native,43,132,8,3,149
+synth,native,44,54,12,23,49
+synth,standardized,42,83,5,20,89
+synth,standardized,43,60,16,44,56
+synth,standardized,44,25,38,103,12

@@ -1,0 +1,152 @@
+{
+  "protocol": "r43_native_review_v1",
+  "seeds": {
+    "42": {
+      "clip_threshold": -0.06043368577957153,
+      "recal_threshold": 1.0513269305229187,
+      "double_threshold": -0.06333404779434204,
+      "alt_threshold": 0.3462742120027542,
+      "operating_width": 1.1800094246864319,
+      "probe_width": 2.5386103987693787,
+      "operating_validation_budget": 0.03,
+      "validation_candidates": [
+        {
+          "validation_budget": 0.0,
+          "width": null,
+          "sent": 0,
+          "ba_glper": 0.989795918367347,
+          "ba_clip_second_view": 0.989795918367347,
+          "rescued": 0,
+          "harmed": 0
+        },
+        {
+          "validation_budget": 0.03,
+          "width": 1.1800094246864319,
+          "sent": 11,
+          "ba_glper": 0.9974489795918368,
+          "ba_clip_second_view": 0.9974489795918368,
+          "rescued": 3,
+          "harmed": 0
+        },
+        {
+          "validation_budget": 0.1,
+          "width": 2.5386103987693787,
+          "sent": 39,
+          "ba_glper": 0.9923469387755102,
+          "ba_clip_second_view": 1.0,
+          "rescued": 4,
+          "harmed": 3
+        }
+      ],
+      "n_validation_native": 392,
+      "n_real": 196,
+      "n_fake": 196,
+      "val_ba_old_clip": 0.989795918367347,
+      "val_ba_recal_clip": 0.989795918367347,
+      "val_ba_glper_all": 0.9336734693877551,
+      "val_ba_clip_two_views_all": 1.0
+    },
+    "43": {
+      "clip_threshold": -0.1132010668516159,
+      "recal_threshold": -0.1132010668516159,
+      "double_threshold": 0.0240095853805542,
+      "alt_threshold": 0.2822839617729187,
+      "operating_width": 1.1341777592897415,
+      "probe_width": 3.000171586871147,
+      "operating_validation_budget": 0.03,
+      "validation_candidates": [
+        {
+          "validation_budget": 0.0,
+          "width": null,
+          "sent": 0,
+          "ba_glper": 0.989795918367347,
+          "ba_clip_second_view": 0.989795918367347,
+          "rescued": 0,
+          "harmed": 0
+        },
+        {
+          "validation_budget": 0.03,
+          "width": 1.1341777592897415,
+          "sent": 11,
+          "ba_glper": 0.9923469387755102,
+          "ba_clip_second_view": 0.9948979591836735,
+          "rescued": 2,
+          "harmed": 1
+        },
+        {
+          "validation_budget": 0.1,
+          "width": 3.000171586871147,
+          "sent": 39,
+          "ba_glper": 0.9872448979591837,
+          "ba_clip_second_view": 1.0,
+          "rescued": 4,
+          "harmed": 5
+        }
+      ],
+      "n_validation_native": 392,
+      "n_real": 196,
+      "n_fake": 196,
+      "val_ba_old_clip": 0.989795918367347,
+      "val_ba_recal_clip": 0.989795918367347,
+      "val_ba_glper_all": 0.9311224489795917,
+      "val_ba_clip_two_views_all": 1.0
+    },
+    "44": {
+      "clip_threshold": -0.006699264049530029,
+      "recal_threshold": -0.0029154419898986816,
+      "double_threshold": -0.9242917895317078,
+      "alt_threshold": 0.42381836473941803,
+      "operating_width": 1.2776307463645935,
+      "probe_width": 3.1774597764015198,
+      "operating_validation_budget": 0.03,
+      "validation_candidates": [
+        {
+          "validation_budget": 0.0,
+          "width": null,
+          "sent": 0,
+          "ba_glper": 0.989795918367347,
+          "ba_clip_second_view": 0.989795918367347,
+          "rescued": 0,
+          "harmed": 0
+        },
+        {
+          "validation_budget": 0.03,
+          "width": 1.2776307463645935,
+          "sent": 11,
+          "ba_glper": 0.9923469387755102,
+          "ba_clip_second_view": 0.9948979591836735,
+          "rescued": 2,
+          "harmed": 1
+        },
+        {
+          "validation_budget": 0.1,
+          "width": 3.1774597764015198,
+          "sent": 39,
+          "ba_glper": 0.9846938775510204,
+          "ba_clip_second_view": 1.0,
+          "rescued": 4,
+          "harmed": 6
+        }
+      ],
+      "n_validation_native": 392,
+      "n_real": 196,
+      "n_fake": 196,
+      "val_ba_old_clip": 0.989795918367347,
+      "val_ba_recal_clip": 0.989795918367347,
+      "val_ba_glper_all": 0.9234693877551021,
+      "val_ba_clip_two_views_all": 1.0
+    }
+  },
+  "primary": "Select review width on native DRCT original validation only, by max GLPER-routed BA, then fewest reviews.",
+  "diagnostic": "Fixed width containing <=10% of validation margins, regardless of selected operating rule.",
+  "budgets_on_validation": [
+    0.0,
+    0.03,
+    0.1
+  ],
+  "positive": "raw_logit > method_threshold",
+  "routing": "abs(native_clip_logit - recal_threshold) <= stored width; null -> never review. Test rates may differ.",
+  "clip_alternate": "Average native and center-crop 256 JPEG95 CLIP raw logits; compare to validation alt_threshold.",
+  "clip_base": "Old two-view pooled threshold for original CLIP; same native-only recal_threshold for all routed branches.",
+  "calibration_source": "Original DRCT validation IDs, CLIP R21 saved logits, DOUBLE_LOCAL R29 frozen copy of R27 head."
+}

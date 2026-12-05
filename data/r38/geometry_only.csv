@@ -1,0 +1,9 @@
+split,view,images,sign_fitted_on_train_native,auroc
+drct,native,1000,-1,100.0
+drct,standardized,1000,-1,50.0
+synth,native,1988,-1,4.120598844576513
+synth,standardized,1988,-1,50.0
+train,native,1978,-1,100.0
+train,standardized,1978,-1,50.0
+val,native,392,-1,100.0
+val,standardized,392,-1,50.0

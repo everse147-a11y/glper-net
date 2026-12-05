@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks": 2241,
+  "primary_archive_checks": 1629,
+  "maximum_absolute_difference": 2.7000623958883807e-13,
+  "scope": "Point estimates and stored-request timing summaries. Bootstrap intervals are provided as archived estimates."
+}

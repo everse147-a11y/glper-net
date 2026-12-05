@@ -1,0 +1,53 @@
+{
+  "checkpoints/sd2_base/config.json": {
+    "accepted_sha256": [
+      "7b5b4da49d16cdd2718a2cc34dc3f50c60e45d5896c4c530548d31e50acaf211",
+      "6b194a1bad5f6ab0431cc254088949b814f75d0c3230483ad8fc6be2cc1495a0"
+    ]
+  },
+  "checkpoints/sd2_base/diffusion_pytorch_model.fp16.safetensors": {
+    "accepted_sha256": [
+      "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+    ]
+  },
+  "checkpoints/vgg16-397923af.pth": {
+    "accepted_sha256": [
+      "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+    ]
+  },
+  "checkpoints/lpips_v0.1_vgg.pth": {
+    "accepted_sha256": [
+      "a78928a0af1e5f0fcb1f3b9e8f8c3a2a5a3de244d830ad5c1feddc79b8432868"
+    ]
+  },
+  "checkpoints/SYNC_SINGLE_seed42.pt": {
+    "accepted_sha256": [
+      "6a03a0025267511985cba6e88e778ba15ff9b8b60fe574a12548275252a070aa"
+    ]
+  },
+  "checkpoints/DOUBLE_LOCAL_seed42.pt": {
+    "accepted_sha256": [
+      "e24f7d6bb7d339ec37d3221e2927c33771980ad20f64baac543b030886ce3a37"
+    ]
+  },
+  "checkpoints/SYNC_SINGLE_seed43.pt": {
+    "accepted_sha256": [
+      "ff7998729a8d42f6148946ebe0ffef842699cbfecf6750d4ab96d975cd23d8e3"
+    ]
+  },
+  "checkpoints/DOUBLE_LOCAL_seed43.pt": {
+    "accepted_sha256": [
+      "86050b0c526e67c4ed93cd525e2c05c9546156e1dcd02dd770975312d5ec5dac"
+    ]
+  },
+  "checkpoints/SYNC_SINGLE_seed44.pt": {
+    "accepted_sha256": [
+      "aeafad01eead31fd59c2dc653ed1ed5b65b0811f72a05d8ee4e8e20453ee5009"
+    ]
+  },
+  "checkpoints/DOUBLE_LOCAL_seed44.pt": {
+    "accepted_sha256": [
+      "719761efb85330b9e5a3b721a89dbb7f1d0fecb14eddd55c155842f1e8ce5bd6"
+    ]
+  }
+}

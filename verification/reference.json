@@ -1,0 +1,53 @@
+{
+  "image_sha256": "b4f1593c3bca3462d069c8675da2719238f5f0280c4731251ec1ae6f6684d0dd",
+  "image_name": "bedroom_000000000632.jpg",
+  "width": 1024,
+  "height": 1024,
+  "view": "native",
+  "seed": 42,
+  "image_id": "drct:drct_sdxl/fake/000000000632",
+  "label": 1,
+  "models": {
+    "SYNC_SINGLE": {
+      "score": 5.2488298416137695,
+      "threshold": 0.14415478706359863,
+      "decision": 1
+    },
+    "DOUBLE_LOCAL": {
+      "score": 6.239920616149902,
+      "threshold": -0.06333404779434204,
+      "decision": 1
+    }
+  },
+  "source": {
+    "dataset": "DRCT-2M",
+    "subset": "stable-diffusion-xl-base-1.0",
+    "upstream_id": "000000000632",
+    "authors": "Baoying Chen, Jishen Zeng, Jianquan Yang, Rui Yang",
+    "paper_url": "https://proceedings.mlr.press/v235/chen24ay.html",
+    "archive_member": "stable-diffusion-xl-base-1.0/val2017/000000000632.jpg",
+    "pixel_sha256_from_inventory": "b4b0b8775f04daeaed009ab58c34d874de7c02ed279e1711b7b5e66994e9c031",
+    "geometry": {
+      "error_width": 512,
+      "error_height": 512,
+      "window_count": 48,
+      "window_edge": 32,
+      "unique_coverage_pct": 18.75
+    },
+    "sampling": "Float32 SD2 and VGG; each image starts a CPU posterior generator with seed 1. The serial pass reconstructs the first floating-point reconstruction using the next draw from that same generator. Readout head seed 42.",
+    "review_policy": "Separate fixed single and forced serial configurations. The seed-42 margin25 distance band is 1.3593503832817078 and would stop after the first pass for this image.",
+    "head_archives": {
+      "SYNC_SINGLE": {
+        "sha256": "6a03a0025267511985cba6e88e778ba15ff9b8b60fe574a12548275252a070aa",
+        "parameters": 6179,
+        "best_step": 3800
+      },
+      "DOUBLE_LOCAL": {
+        "sha256": "e24f7d6bb7d339ec37d3221e2927c33771980ad20f64baac543b030886ce3a37",
+        "parameters": 6252,
+        "best_step": 4000
+      }
+    },
+    "release_archive": "stable-diffusion-xl-base-1.0.zip"
+  }
+}

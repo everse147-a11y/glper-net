@@ -1,0 +1,9 @@
+# Python 3.11. Install torch and torchvision first using the matching PyTorch index.
+# Pixel acceptance used torch==2.14.1+cu130 and torchvision==0.29.1+cu130.
+# The following are direct inference dependencies; the hub pin comes from the original setup.
+numpy==2.4.6
+Pillow==12.3.0
+diffusers==0.25.1
+huggingface-hub==0.20.2
+safetensors==0.4.1
+lpips==0.1.4

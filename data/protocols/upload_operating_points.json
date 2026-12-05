@@ -1,0 +1,156 @@
+{
+  "version": "44.1",
+  "seeds": {
+    "42": {
+      "thresholds": {
+        "STATS_ONLY": 0.04433193802833557,
+        "SYNC_SINGLE": 0.14415478706359863,
+        "DOUBLE_LOCAL": -0.06333404779434204,
+        "CLIP_LINEAR": -0.06043368577957153
+      },
+      "fpr5_thresholds": {
+        "STATS_ONLY": 1.8039158582687378,
+        "SYNC_SINGLE": 1.3243682384490967,
+        "DOUBLE_LOCAL": 1.1323643922805786,
+        "CLIP_LINEAR": -2.7872796058654785
+      },
+      "bands": {
+        "10": 0.5289733111858369,
+        "25": 1.3593503832817078,
+        "50": 2.464232087135315
+      },
+      "validation": {
+        "STATS_ONLY": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        },
+        "SYNC_SINGLE": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204,
+          "review_10_pct": 10.076530612244898,
+          "review_25_pct": 25.0,
+          "review_50_pct": 50.0
+        },
+        "DOUBLE_LOCAL": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        },
+        "CLIP_LINEAR": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        }
+      }
+    },
+    "43": {
+      "thresholds": {
+        "STATS_ONLY": 0.6019832193851471,
+        "SYNC_SINGLE": -0.5868861079216003,
+        "DOUBLE_LOCAL": 0.0240095853805542,
+        "CLIP_LINEAR": -0.1132010668516159
+      },
+      "fpr5_thresholds": {
+        "STATS_ONLY": 2.0961594581604004,
+        "SYNC_SINGLE": 0.6100298166275024,
+        "DOUBLE_LOCAL": 1.2271571159362793,
+        "CLIP_LINEAR": -2.8789587020874023
+      },
+      "bands": {
+        "10": 0.5686153769493103,
+        "25": 1.3534576743841171,
+        "50": 2.461848556995392
+      },
+      "validation": {
+        "STATS_ONLY": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        },
+        "SYNC_SINGLE": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204,
+          "review_10_pct": 10.076530612244898,
+          "review_25_pct": 25.0,
+          "review_50_pct": 50.0
+        },
+        "DOUBLE_LOCAL": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        },
+        "CLIP_LINEAR": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        }
+      }
+    },
+    "44": {
+      "thresholds": {
+        "STATS_ONLY": 0.4038335680961609,
+        "SYNC_SINGLE": -1.2289201617240906,
+        "DOUBLE_LOCAL": -0.9242917895317078,
+        "CLIP_LINEAR": -0.006699264049530029
+      },
+      "fpr5_thresholds": {
+        "STATS_ONLY": 2.1639318466186523,
+        "SYNC_SINGLE": 0.4766796827316284,
+        "DOUBLE_LOCAL": 0.5040355920791626,
+        "CLIP_LINEAR": -2.9088711738586426
+      },
+      "bands": {
+        "10": 0.6198077738285065,
+        "25": 1.5128944516181946,
+        "50": 2.873587667942047
+      },
+      "validation": {
+        "STATS_ONLY": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        },
+        "SYNC_SINGLE": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204,
+          "review_10_pct": 10.076530612244898,
+          "review_25_pct": 25.0,
+          "review_50_pct": 50.0
+        },
+        "DOUBLE_LOCAL": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        },
+        "CLIP_LINEAR": {
+          "views": 784,
+          "real_views": 392,
+          "real_originals": 196,
+          "fpr5_observed_pct": 4.846938775510204
+        }
+      }
+    }
+  },
+  "positive": "raw logit > head-specific cutoff",
+  "primary": "Original saved thresholds; MARGIN_25 is the primary review rule.",
+  "secondary": "Each base head has a separate 5% validation FPR cutoff. Routing uses the SAME primary margin mask and switches between those two head decisions. This does not impose 5% FPR on the routed or external outputs.",
+  "calibration": "Original 196 validation pairs in native and central-crop/JPEG95 views. No new upload view or test label is used.",
+  "ranking": "AUROC and AP are reported for four base heads only. Routed policies return binary decisions; unlike head logits are not spliced into a ranking.",
+  "bands": "10/25/50 percent quantiles of absolute validation distance from the ORIGINAL single threshold, pooled over two original views. Actual external rates may differ.",
+  "random": "SHA256 order independent of labels, with the same actual review count as MARGIN_25 in each cohort/view/seed."
+}

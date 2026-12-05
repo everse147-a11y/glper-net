@@ -1,0 +1,65 @@
+{
+  "models": {
+    "SYNC_SINGLE": {
+      "score": 5.2488298416137695,
+      "threshold": 0.14415478706359863,
+      "decision": 1
+    },
+    "DOUBLE_LOCAL": {
+      "score": 6.239920616149902,
+      "threshold": -0.06333404779434204,
+      "decision": 1
+    }
+  },
+  "geometry": {
+    "input_width": 1024,
+    "input_height": 1024,
+    "error_width": 512,
+    "error_height": 512,
+    "map_width": 512,
+    "map_height": 512,
+    "window_count": 48,
+    "window_edge": 32,
+    "unique_pixels": 49152,
+    "map_pixels": 262144,
+    "unique_coverage_pct": 18.75,
+    "coverage": 0.1875,
+    "visits_per_covered_pixel": 1.0,
+    "grid_rows": 6,
+    "grid_columns": 8,
+    "pad_right": 0,
+    "pad_bottom": 0
+  },
+  "source_size_wh": [
+    1024,
+    1024
+  ],
+  "view": "native",
+  "seed": 42,
+  "posterior_cpu_seed": 1,
+  "reconstruction_inputs": [
+    "original_float_rgb",
+    "first_reconstruction_float_rgb"
+  ],
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "numeric_settings": {
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "cpu_threads": 4
+  },
+  "versions": {
+    "python": "3.11.17",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "Pillow": "12.3.0",
+    "diffusers": "0.25.1",
+    "safetensors": "0.4.1",
+    "lpips": "0.1.4"
+  }
+}

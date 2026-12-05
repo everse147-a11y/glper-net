@@ -1,0 +1,24 @@
+{
+  "version": "double_reconstruction27_v1",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "definitions": {
+    "SYNC_SINGLE": "G(stats(E1)) + L(E1); synchronous 4000-step single baseline",
+    "SYNC_STATS_ONLY": "G(stats(E1)) + H(stats(E1)); 6179-parameter statistics-only control",
+    "DOUBLE_GLOBAL": "G(stats(E1)) + H(concat(stats(E1),stats(E2))); no spatial local input",
+    "DOUBLE_LOCAL": "G(stats(E1)) + L(concat_channels(E1,E2)); prespecified primary candidate",
+    "DUPLICATE_E1": "same DOUBLE_LOCAL architecture with concat_channels(E1,E1)",
+    "SHUFFLED_E2": "same DOUBLE_LOCAL architecture; fixed within-image derangement of 48 E2 regions",
+    "E2_ONLY": "same SYNC_SINGLE architecture applied only to E2",
+    "FULL_MEAN": "negative mean of complete E1 LPIPS map; no head training",
+    "MSE_SINGLE": "negative MSE(x0,x1); no head training",
+    "MSE_RATIO": "-log((MSE(x0,x1)+1e-12)/(MSE(x1,x2)+1e-12)); no head training"
+  },
+  "selection": "mean native/standardized validation AUROC, then BCE; threshold on pooled validation only",
+  "normalization": "training originals, both views only; E1/E2 separately; each statistics column separately",
+  "exposure": "same 16-original paired-view batches; same 2000-step stream repeated twice; not equal inference FLOPs",
+  "old_head_policy": "archive old SYNC unchanged; refit all heads on matched float E1/E2"
+}

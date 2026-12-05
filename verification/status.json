@@ -1,0 +1,11 @@
+{
+  "status": "passed_single_and_serial_from_pixels",
+  "score_atol": 0.0005,
+  "score_rtol": 5e-05,
+  "protocols": [
+    "seed42",
+    "native",
+    "SYNC_SINGLE",
+    "serial DOUBLE_LOCAL"
+  ]
+}

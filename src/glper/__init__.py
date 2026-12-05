@@ -1,0 +1,1 @@
+"""Frozen GLPER-Net inference."""

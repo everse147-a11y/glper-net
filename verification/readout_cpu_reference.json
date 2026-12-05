@@ -1,0 +1,127 @@
+{
+  "case_type": "deterministic synthetic error fields; reference computed using archived 5090 source with all 6 original heads on a CPU",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "cases": {
+    "256x256": {
+      "geometry": {
+        "input_width": 256,
+        "input_height": 256,
+        "error_width": 128,
+        "error_height": 128,
+        "map_width": 128,
+        "map_height": 128,
+        "window_count": 48,
+        "window_edge": 32,
+        "unique_pixels": 16384,
+        "map_pixels": 16384,
+        "unique_coverage_pct": 100.0,
+        "coverage": 1.0,
+        "visits_per_covered_pixel": 3.0,
+        "grid_rows": 6,
+        "grid_columns": 8,
+        "pad_right": 0,
+        "pad_bottom": 0
+      },
+      "features_sha256": {
+        "p1": "5adecf17e8a55bf8ef8635ad5823d56808704fdc1825b127c1d939854d04e9fb",
+        "p2": "55cfd1196225108be0b6ba7a8d52e45956f59a90f9544459ffe44b2d1df8fc3e",
+        "stats1": "971b28f796a6c95c8a33f2e5f94d141f951203d0043616bf02e801909ff5207b"
+      },
+      "scores": {
+        "42": {
+          "SYNC_SINGLE": -1.1309691667556763,
+          "DOUBLE_LOCAL": 2.224270820617676
+        },
+        "43": {
+          "SYNC_SINGLE": -1.9662067890167236,
+          "DOUBLE_LOCAL": 0.8888404369354248
+        },
+        "44": {
+          "SYNC_SINGLE": -0.24959033727645874,
+          "DOUBLE_LOCAL": 0.6807601451873779
+        }
+      }
+    },
+    "643x497": {
+      "geometry": {
+        "input_width": 643,
+        "input_height": 497,
+        "error_width": 321,
+        "error_height": 248,
+        "map_width": 321,
+        "map_height": 248,
+        "window_count": 48,
+        "window_edge": 32,
+        "unique_pixels": 49152,
+        "map_pixels": 79608,
+        "unique_coverage_pct": 61.74253843834791,
+        "coverage": 0.617425384383479,
+        "visits_per_covered_pixel": 1.0,
+        "grid_rows": 6,
+        "grid_columns": 8,
+        "pad_right": 5,
+        "pad_bottom": 7
+      },
+      "features_sha256": {
+        "p1": "221628fb376826491285f07f8870edd570abae7b851d9ece1e1f33876d9baad1",
+        "p2": "e521aa7b307d0176d11161c2c947ee9e8b7b1a101dd85b3abec4699fdaa73c48",
+        "stats1": "c3e27af84c504a32a705e1ad8fdb6a6f002eea0b8f0029d03d69f48272147dea"
+      },
+      "scores": {
+        "42": {
+          "SYNC_SINGLE": -1.3475961685180664,
+          "DOUBLE_LOCAL": 2.013226270675659
+        },
+        "43": {
+          "SYNC_SINGLE": -1.9100031852722168,
+          "DOUBLE_LOCAL": 0.7741172313690186
+        },
+        "44": {
+          "SYNC_SINGLE": -0.498893141746521,
+          "DOUBLE_LOCAL": 0.6828551292419434
+        }
+      }
+    },
+    "1024x1024": {
+      "geometry": {
+        "input_width": 1024,
+        "input_height": 1024,
+        "error_width": 512,
+        "error_height": 512,
+        "map_width": 512,
+        "map_height": 512,
+        "window_count": 48,
+        "window_edge": 32,
+        "unique_pixels": 49152,
+        "map_pixels": 262144,
+        "unique_coverage_pct": 18.75,
+        "coverage": 0.1875,
+        "visits_per_covered_pixel": 1.0,
+        "grid_rows": 6,
+        "grid_columns": 8,
+        "pad_right": 0,
+        "pad_bottom": 0
+      },
+      "features_sha256": {
+        "p1": "aaaa97571434abc4dc818d6835439a34ba3dc5661898e90d2eef77aa5dcfa28d",
+        "p2": "dfecad04b6a92651e727fb8d054c7c6d2048731be1e55a32f156a3a8a29b70a0",
+        "stats1": "c74a3264e5311b4072eda976647bce3016c20fe27ca285bc03b6392df20bf4fa"
+      },
+      "scores": {
+        "42": {
+          "SYNC_SINGLE": -1.313712239265442,
+          "DOUBLE_LOCAL": 2.112863302230835
+        },
+        "43": {
+          "SYNC_SINGLE": -2.260648250579834,
+          "DOUBLE_LOCAL": 0.5853314399719238
+        },
+        "44": {
+          "SYNC_SINGLE": -0.42018479108810425,
+          "DOUBLE_LOCAL": 0.4388035237789154
+        }
+      }
+    }
+  }
+}

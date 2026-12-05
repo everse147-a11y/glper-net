@@ -1,0 +1,194 @@
+{
+  "scope": "The historical pixel run used the files under accepted_file_sha256. The public subset retains the listed functions and the entry module. Checkpoint path routing was adapted to the public layout. Function hashes use the Python 3.11 AST without location fields.",
+  "accepted_file_sha256": {
+    "clean_runtime.py": "19d22d877a485696866b84e633f99a4219227347d8813430c8b42ea57c784cde",
+    "runtime/legacy/05_aeroblade_local_pooling.py": "a1004784b963f8854d24aee1ed79e373e5f3f83d626895fda68623b02d775fc2",
+    "runtime/legacy/aeroblade11_reconstruction.py": "1df7cfdaf584b280d2127341c32a0429ecad2eb8ed2f89175d55fab50e510c1a",
+    "runtime/legacy/aeroblade13_bridge_maps.py": "496452528c80d605a6c160877b71a25bb144cdb3cb0e35e4f954562766ba9156",
+    "runtime/legacy/aeroblade16_fit.py": "72998cae3d01a80277c539bd29c2fb198ada2b9d2e842afcb59fbbcf6e8b5580",
+    "runtime/legacy/aeroblade27_data.py": "1f8de37ef083e92e63b1980d28f92f644ca794657f00d27c515f02030616a3c7",
+    "runtime/legacy/aeroblade27_fit.py": "f642fe8818f1dc970e07a4dd6e7c05a4b5e86697d70a2019978c2ff9fff2acc0",
+    "runtime/legacy/aeroblade32_numerics.py": "af14a246878935332fe6a66808be874bad66a9243c9046f5b2d4a16eaacf7193",
+    "runtime/r44_models.py": "30afa78f84e1fdc1f8cf64e43cfd242872525ea760a8237bfb3a4440774d0fbb"
+  },
+  "retained_code": [
+    {
+      "source": "clean_runtime.py",
+      "release": "src/glper/clean_runtime.py",
+      "file_sha256": "19d22d877a485696866b84e633f99a4219227347d8813430c8b42ea57c784cde"
+    },
+    {
+      "source": "runtime/legacy/aeroblade13_bridge_maps.py",
+      "release": "src/glper/runtime/legacy/aeroblade13_bridge_maps.py",
+      "symbol": "load_autoencoder",
+      "syntax_sha256": "b3b829046ddd365847455f6e64088bf02f1cd93ad0b893ccb93025e9ba7b9988"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "standardize_image",
+      "syntax_sha256": "1f091b2750bca057cbb94dacdf9ee2c31bc81cd89aec40d27e34ff1ee289a630"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "image_tensor",
+      "syntax_sha256": "2e140700c43c3014a47583844a512d839699f5376421ccb05c281a8488e1033a"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "reconstruct_float",
+      "syntax_sha256": "b5528d3260372d696938baac28571480fb46a70bd2d9c5b494d1c0bd68465190"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "normalized_vgg",
+      "syntax_sha256": "089f70736dc498d64451460c0eba56034f96b3f98ff350b405403a3feb7cba89"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "error_map",
+      "syntax_sha256": "d2c60ac1e6fe113876d1a28b6c01c58f5c262c7c4c410325f1835b210fea0129"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "crop_error_regions",
+      "syntax_sha256": "5198141ad89fe2b72cf90eb902521b4be47611bceba591a5ff24d544f2a163ff"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_data.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_data.py",
+      "symbol": "distribution_features",
+      "syntax_sha256": "f29c6d0144841759d1ab9b7edc7f0fda7ec9f88521bff6e4f09ba4930f56e7fd"
+    },
+    {
+      "source": "runtime/legacy/aeroblade16_fit.py",
+      "release": "src/glper/runtime/legacy/aeroblade16_fit.py",
+      "symbol": "ErrorStatsMLP",
+      "syntax_sha256": "cb924023c4ee4f75e1a59017924892ca9bedbf4da06fb10fde0e5826b7a18017"
+    },
+    {
+      "source": "runtime/legacy/05_aeroblade_local_pooling.py",
+      "release": "src/glper/runtime/legacy/05_aeroblade_local_pooling.py",
+      "symbol": "PatchModel",
+      "syntax_sha256": "7783f6339c8b5fccb7a5b790e3d2905bd8f7952e3a96e8e7809aa0735a3796f8"
+    },
+    {
+      "source": "runtime/legacy/05_aeroblade_local_pooling.py",
+      "release": "src/glper/runtime/legacy/05_aeroblade_local_pooling.py",
+      "symbol": "ScalarModel",
+      "syntax_sha256": "0476b3de5dd137a8258c07f642a08239c2730891c88156dcc9260f7a396f6e18"
+    },
+    {
+      "source": "runtime/legacy/05_aeroblade_local_pooling.py",
+      "release": "src/glper/runtime/legacy/05_aeroblade_local_pooling.py",
+      "symbol": "initial_states",
+      "syntax_sha256": "0f863f543822809f215c3053799ba09e9afca4cd5f8c1cce4138638676d1605a"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_fit.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_fit.py",
+      "symbol": "LocalReadout",
+      "syntax_sha256": "5c3a76b53a717f39fcca77ac06277daa7c627f0b48edbc00ff0d444f8de6f1b3"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_fit.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_fit.py",
+      "symbol": "StatsCorrection",
+      "syntax_sha256": "722dab18e3a435280bf9078ddfde1737cb1120e087ed4cfaf86339dd41135ed3"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_fit.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_fit.py",
+      "symbol": "Readout",
+      "syntax_sha256": "e4fd516d677d1b549d39376e2507d263a34b5392989f0aa599ac2a8f46bace7c"
+    },
+    {
+      "source": "runtime/legacy/aeroblade27_fit.py",
+      "release": "src/glper/runtime/legacy/aeroblade27_fit.py",
+      "symbol": "make_model",
+      "syntax_sha256": "8578e60a96c7fca5dd38d6eb824d30fdc958138be708db1657a0c64343062781"
+    },
+    {
+      "source": "runtime/legacy/aeroblade32_numerics.py",
+      "release": "src/glper/runtime/legacy/aeroblade32_numerics.py",
+      "file_sha256": "af14a246878935332fe6a66808be874bad66a9243c9046f5b2d4a16eaacf7193"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "_use_bundled_scripts",
+      "syntax_sha256": "d019cddb8c4ead48d5e962539d104a3cdc2fe965cf6175cb3a6ea323ffc18a74"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "_saved",
+      "syntax_sha256": "462987660517c88a0227bae9f728200cddbaf398cbd926ba157a9a6adb440f42"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "geometry",
+      "syntax_sha256": "721296da4348533094d775b1ab862f4dff9363689d4dd8f240a56949d0d8d173"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels._seeds",
+      "syntax_sha256": "8ef6786395218f0226d7ed06906a9d70721d9fb357e629fab6f634d022a36fbb"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels.extract_first",
+      "syntax_sha256": "598736ba255b9c64a36a49d8c0239f96c0060eab4ed808da8fc748c88c646e24"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels._context",
+      "syntax_sha256": "c561fbc0d05230e73e31ad5439cc22c1c7da10430c34c69630f2792649f15e35"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels._readout",
+      "syntax_sha256": "dd2c1dfcce6fde9547c876a2ed5bd8b71ea68105315b9c962d2187fcd36e8d54"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels.score_first",
+      "syntax_sha256": "989e3bb0f61bd88e36ad96ca72148787e782a94e6cfa51c00faeac8472af057b"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels.complete_second",
+      "syntax_sha256": "16df580bad54101a376a9c1075e99e4a63bf53e4aea91b8c7e7b3de4ba67c40c"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels.release",
+      "syntax_sha256": "d68f5921e772e742031ee5c4493f026478dbb5961ae196ddf9637a91d78ccf13"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels.score_all",
+      "syntax_sha256": "9baf1304ca2c3e9f6c159a3bf2a991a115124925117a63e5583734890c46a3d3"
+    },
+    {
+      "source": "runtime/r44_models.py",
+      "release": "src/glper/runtime/r44_models.py",
+      "symbol": "FrozenModels.close",
+      "syntax_sha256": "dac6a576f701c30352cb5b1f22518eb50b2d81ea9605ed41928df48390709358"
+    }
+  ]
+}

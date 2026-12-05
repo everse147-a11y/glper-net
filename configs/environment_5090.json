@@ -1,0 +1,24 @@
+{
+  "versions": {
+    "python": "3.11.17",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "Pillow": "12.3.0",
+    "diffusers": "0.25.1",
+    "safetensors": "0.4.1",
+    "lpips": "0.1.4"
+  },
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5090 D v2",
+  "numeric_settings": {
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "cpu_threads": 4
+  },
+  "posterior_cpu_seed": 1,
+  "platform": "Windows x64",
+  "hub_setup_record": "huggingface-hub 0.20.2, from the installation recipe; hub version was not logged in the pixel run."
+}
