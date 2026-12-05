@@ -1,0 +1,2 @@
+# Keep exact release bytes when publishing or checking out on Windows.
+* -text

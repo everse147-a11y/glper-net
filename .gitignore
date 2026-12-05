@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+replay-output/
+checkpoints/sd2_base/
+checkpoints/vgg16-397923af.pth
+checkpoints/lpips_v0.1_vgg.pth
